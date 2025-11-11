@@ -1,0 +1,58 @@
+[
+  {
+    "origem": "recebeLance",
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "cavaloId": "cavalo-arabe-puro-001",
+    "lanceId": "lance-001",
+    "valor": 150000.0,
+    "acao": "LANCE_ENFILEIRADO",
+    "data": "2025-11-11T00:07:59.387568"
+  },
+  {
+    "origem": "recebeLance",
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "cavaloId": "cavalo-arabe-puro-001",
+    "lanceId": "lance-002",
+    "valor": 180000.0,
+    "acao": "LANCE_ENFILEIRADO",
+    "data": "2025-11-11T00:08:03.084640"
+  },
+  {
+    "origem": "recebeLance",
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "cavaloId": "cavalo-arabe-puro-001",
+    "lanceId": "lance-003",
+    "valor": 120000.0,
+    "acao": "LANCE_ENFILEIRADO",
+    "data": "2025-11-11T00:08:06.887985"
+  },
+  {
+    "origem": "processarLances",
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "lanceId": "lance-001",
+    "acao": "LANCE_PROCESSADO",
+    "data": "2025-11-11T00:08:09.876043"
+  },
+  {
+    "origem": "processarLances",
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "lanceId": "lance-002",
+    "acao": "LANCE_PROCESSADO",
+    "data": "2025-11-11T00:08:09.892467"
+  },
+  {
+    "origem": "processarLances",
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "lanceId": "lance-003",
+    "valor": 120000.0,
+    "acao": "LANCE_REJEITADO_MENOR_QUE_ATUAL",
+    "data": "2025-11-11T00:08:09.903316"
+  },
+  {
+    "origem": "processarLances",
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "lanceId": "lance-003",
+    "acao": "LANCE_PROCESSADO",
+    "data": "2025-11-11T00:08:09.915319"
+  }
+]

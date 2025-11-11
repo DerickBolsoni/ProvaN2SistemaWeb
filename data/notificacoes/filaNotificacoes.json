@@ -1,0 +1,11 @@
+[
+  {
+    "tipo": "NOVO_LANCE_VENCEDOR",
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "cavaloId": "cavalo-arabe-puro-001",
+    "lanceId": "lance-002",
+    "valor": 180000.0,
+    "compradorId": "comprador-maria-santos",
+    "quando": "2025-11-11T00:08:09.887029"
+  }
+]

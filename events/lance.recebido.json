@@ -1,0 +1,12 @@
+{
+  "lanceId": "lance-001",
+  "leilaoId": "leilao-cavalo-arabe-001",
+  "cavaloId": "cavalo-arabe-puro-001",
+  "compradorId": "comprador-joao-silva",
+  "valor": 150000.00,
+  "comprador": {
+    "nome": "João Silva",
+    "cpf": "123.456.789-00",
+    "email": "joao.silva@email.com"
+  }
+}

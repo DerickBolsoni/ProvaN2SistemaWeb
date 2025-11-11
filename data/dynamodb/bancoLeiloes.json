@@ -1,0 +1,11 @@
+[
+  {
+    "leilaoId": "leilao-cavalo-arabe-001",
+    "cavaloId": "cavalo-arabe-puro-001",
+    "lanceAtual": 180000.0,
+    "compradorAtual": "comprador-maria-santos",
+    "lanceId": "lance-002",
+    "criadoEm": "2025-11-11T00:08:09.876023",
+    "atualizadoEm": "2025-11-11T00:08:09.887022"
+  }
+]
